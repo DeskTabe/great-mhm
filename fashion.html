@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Брендовая обувь | KICKS</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">KICKS</a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html#catalog">Каталог</a></li>
+                        <li><a href="index.html#about">О нас</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="cart-icon" id="cart-icon">
+                        <img src="картинки/basket.png" alt="Корзина" height="30px" width="30px">
+                        <span class="cart-count" id="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Содержимое страницы категории -->
+    <section class="categories">
+        <div class="container">
+            <h1>Брендовая обувь</h1>
+            <p>Актуальные модели, которые подчеркнут ваш стиль и индивидуальность</p>
+            
+            <div class="product-grid">
+                <!-- Товар 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Balenciaga Triple S.png" alt="Balenciaga Triple S">
+                    </div>
+                    <div class="product-info">
+                        <h3>Balenciaga Triple S</h3>
+                        <p>Массивные кроссовки в стиле dad shoes — икона моды</p>
+                        <div class="product-price">79 990 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Maison Margiela Replica.png" alt="Maison Margiela Replica">
+                    </div>
+                    <div class="product-info">
+                        <h3>Maison Margiela Replica</h3>
+                        <p>Винтажные кроссовки ручной работы из премиальной кожи</p>
+                        <div class="product-price">64 500 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Alexander McQueen Oversized.png" alt="Alexander McQueen Oversized">
+                    </div>
+                    <div class="product-info">
+                        <h3>Alexander McQueen Oversized</h3>
+                        <p>Лаконичный дизайн с утолщённой подошвой и контрастной пяткой</p>
+                        <div class="product-price">58 900 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Off-White Out Of Office.png" alt="Off-White Out Of Office">
+                    </div>
+                    <div class="product-info">
+                        <h3>Off-White Out Of Office</h3>
+                        <p>Яркий дизайн с элементами стритвира и фирменной стрелкой</p>
+                        <div class="product-price">52 300 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 5 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Nike x Sacai VaporWaffle.png" alt="Nike x Sacai VaporWaffle">
+                    </div>
+                    <div class="product-info">
+                        <h3>Nike x Sacai VaporWaffle</h3>
+                        <p>Коллаборация с японским брендом — двойные язычки и многослойность</p>
+                        <div class="product-price">29 990 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Магазин</h4>
+                    <ul>
+                        <li><a href="index.html#catalog">Каталог</a></li>
+                        <li><a href="#">Акции</a></li>
+                        <li><a href="#">Новинки</a></li>
+                        <li><a href="#">Популярное</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Помощь</h4>
+                    <ul>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат и обмен</a></li>
+                        <li><a href="#">Размеры</a></li>
+                        <li><a href="#">Вопросы и ответы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>О компании</h4>
+                    <ul>
+                        <li><a href="index.html#about">О нас</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Партнеры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Подписка</h4>
+                    <p>Подпишитесь на наши новости и акции</p>
+                    <form class="footer-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit">OK</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 KICKS</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Ваша корзина</h2>
+            <div class="cart-items" id="cart-items"></div>
+            <div class="cart-total">
+                Итого: <span id="cart-total-price">0</span> ₽
+            </div>
+            <button class="button" id="checkout-button" style="width: 100%;">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>

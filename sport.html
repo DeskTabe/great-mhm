@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спортивные кроссовки | KICKS</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">KICKS</a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html#catalog">Каталог</a></li>
+                        <li><a href="index.html#about">О нас</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="cart-icon" id="cart-icon">
+                        <img src="картинки/basket.png" alt="Корзина" height="30px" width="30px">
+                        <span class="cart-count" id="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Содержимое страницы категории -->
+    <section class="categories">
+        <div class="container">
+            <h1>Спортивные кроссовки</h1>
+            <p>Кроссовки для занятий спортом и активного образа жизни</p>
+            
+            <div class="product-grid">
+                <!-- Товар 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Nike Air Zoom Pegasus 40.png" alt="Nike Air Zoom Pegasus">
+                    </div>
+                    <div class="product-info">
+                        <h3>Nike Air Zoom Pegasus 40</h3>
+                        <p>Универсальные беговые кроссовки с отличной амортизацией</p>
+                        <div class="product-price">11 499 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Adidas Ultraboost Light.png" alt="Adidas Ultraboost Light">
+                    </div>
+                    <div class="product-info">
+                        <h3>Adidas Ultraboost Light</h3>
+                        <p>Максимальная энергия и комфорт для длительных пробежек</p>
+                        <div class="product-price">13 999 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Puma Velocity Nitro 2.png" alt="Puma Velocity Nitro 2">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puma Velocity Nitro 2</h3>
+                        <p>Легкие и отзывчивые кроссовки для ежедневных тренировок</p>
+                        <div class="product-price">9 799 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Asics Gel-Kayano 30.png" alt="Asics Gel-Kayano 30">
+                    </div>
+                    <div class="product-info">
+                        <h3>Asics Gel-Kayano 30</h3>
+                        <p>Стабильность и поддержка для бегунов с гиперпронацией</p>
+                        <div class="product-price">14 299 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 5 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="картинки/Reebok Floatride Energy 5.png" alt="Reebok Floatride Energy 5">
+                    </div>
+                    <div class="product-info">
+                        <h3>Reebok Floatride Energy 5</h3>
+                        <p>Доступные беговые кроссовки с отличной амортизацией</p>
+                        <div class="product-price">7 899 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Магазин</h4>
+                    <ul>
+                        <li><a href="index.html#catalog">Каталог</a></li>
+                        <li><a href="#">Акции</a></li>
+                        <li><a href="#">Новинки</a></li>
+                        <li><a href="#">Популярное</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Помощь</h4>
+                    <ul>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат и обмен</a></li>
+                        <li><a href="#">Размеры</a></li>
+                        <li><a href="#">Вопросы и ответы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>О компании</h4>
+                    <ul>
+                        <li><a href="index.html#about">О нас</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Партнеры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Подписка</h4>
+                    <p>Подпишитесь на наши новости и акции</p>
+                    <form class="footer-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit">OK</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 KICKS</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Ваша корзина</h2>
+            <div class="cart-items" id="cart-items"></div>
+            <div class="cart-total">
+                Итого: <span id="cart-total-price">0</span> ₽
+            </div>
+            <button class="button" id="checkout-button" style="width: 100%;">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
